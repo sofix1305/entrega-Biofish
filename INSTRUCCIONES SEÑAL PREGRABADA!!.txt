@@ -1,0 +1,13 @@
+Instrucciones señal pregrabada: 
+
+Cabe destacar que la versión de simulación mediante señal pregrabada ha sido una versión de tránsito y contiene algunos pequeños errores de "apariencia" del juego que se han arreglado para la versión final en tiempo real. 
+
+En la carpeta juegoConSeñalPregrabada se encuentra la versión de Unity que permite hacer una simulación del juego SIN TIEMPO REAL, sino mediante las señales pregrabadas de cada nivel que se encuentran el los ficheros emg_nivel0, emg_nivel1 y emg_nivel2. Para poder llevar a cabo dicha simulación primero se debe importar en unity la carpeta juegoConSeñalPregrabada, entrar en la carpeta Scenes y seleccionar el nivel0. Por otro lado, en Matlab se tiene que abrir el documento PROYECTO. Aquí aparecerán en las líneas 16, 18 y 20 los comandos que importan los ficheros de la señal de los niveles. Hay que asegurarse que la línea 16 no aparezca comentada para el correcto procesado de la señal del nivel 0. ¡Los demás ficheros sí que tienen que estar comentados o aparecerá un error!. Entonces, se tiene que iniciar el juego en Unity y, seguidamente, hay que ejecutar el código de Matlab para la señal del nivel 0. En unity, en la pestaña Console, se pueden ver los comandos que se mandan por TCP desde Matlab. Una vez se haya acabado el nivel0 correctamente, debería aparecer automáticamente la interfaz del nivel1. A continuación, hay que comentar la linea 16 de Matlab, "descomentar" la linea 18 que importa la señal para llevar a cabo el nivel1 y, luego, volver a ejecutar Matlab. La misma dinámica se utiliza para el nivel2 en la línea 20. Al finalizar todos los niveles, tiene que aparecer el certificado de éxito. 
+NOTA: al tratarse de una señal pregrabada se han desactivado los elementos enemigos ya que tienen un movimiento aleatorio. Esto se ha hecho para permitir la correcta finalización del juego. 
+
+Se ha elegido no implementar en la memoria las instrucciones para la señal pregrabada ya que sirve solo para que la docente pueda probar el juego sin hacer uso de los electrodos, si lo desea.
+
+Instrucciones señal en tiempo real: 
+
+Dado que la versión en tiempo real es la definitiva del juego, la descripción de su ejecución se puede encontrar en la memoria Biofish_Memoria.pdf en el apartado 1.1 Guia de uso. 
+
